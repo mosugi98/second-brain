@@ -1,0 +1,11 @@
+{
+  "name": "second-brain",
+  "private": true,
+  "description": "Single-file second brain app: notes, stylus ink pad, neural graph, Ask Claude",
+  "scripts": {
+    "test": "node tests/smoke.js && node tests/smoke2.js && node tests/smoke3.js && node tests/rm.js",
+    "syntax": "node scripts/syntax-check.js",
+    "apk": "bash scripts/make-apk.sh"
+  },
+  "devDependencies": { "jsdom": "^24.1.3" }
+}
